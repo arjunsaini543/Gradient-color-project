@@ -1,0 +1,55 @@
+.sec {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 16rem;
+}
+.copycode {
+  font-family: "Times New Roman", Times, serif;
+  font-size: large;
+  border-left: 2px solid rgba(255, 255, 255, 0.349);
+  background-color: rgba(255, 255, 255, 0.144);
+  border-radius: 0.5rem;
+  height: 60px;
+  padding-top: 10px;
+  padding-left: 7px;
+  padding-right: 5px;
+  text-align: center;
+  color: white;
+  cursor: pointer;
+}
+#button1 {
+  background-color: #ffafcc;
+  border: none;
+  border-radius: 1rem;
+  font-size: large;
+  filter: drop-shadow(2px 2px 2px black);
+  cursor: pointer;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+#button1:active {
+  filter: drop-shadow(2px 2px 2px white);
+}
+#button2 {
+  background-color: #cdb4db;
+  border: none;
+  border-radius: 1rem;
+  font-size: large;
+  filter: drop-shadow(2px 2px 2px black);
+  cursor: pointer;
+  margin-left: 1rem;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+#button2:active {
+  filter: drop-shadow(2px 2px 2px white);
+}
+.copycode:active {
+  background-color: rgba(255, 255, 255, 0.384);
+}
