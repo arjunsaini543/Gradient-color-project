@@ -1,9 +1,35 @@
+.heading {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  background: linear-gradient(90deg, #00eeff, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-top: 5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: gradientShift 3s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
 .sec {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  margin-top: 16rem;
+  margin-top: 7rem;
 }
 .copycode {
   font-family: "Times New Roman", Times, serif;
